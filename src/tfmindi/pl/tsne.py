@@ -104,7 +104,6 @@ def tsne(
     dict
         The palette used for colouring, mapping category label -> colour.
     """
-    
     if dot_size is None:
         dot_size = fig_edge ** 2 / 5
  

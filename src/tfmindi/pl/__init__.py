@@ -12,7 +12,7 @@ from tfmindi.pl.ct_heatmap import cell_type_nes_heatmap, ct_by_ct_heatmap
 from tfmindi.pl.dbd_heatmap import dbd_heatmap
 from tfmindi.pl.logo import pattern_logos
 from tfmindi.pl.region_topics import dbd_topic_heatmap, plot_top_motifs, region_topic_tsne
-from tfmindi.pl.tsne import region_tsne, tsne, tsne_logos
+from tfmindi.pl.tsne import tsne, tsne_logos
 
 __all__ = [
     "tsne",
